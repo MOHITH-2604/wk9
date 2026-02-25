@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="users.xsl"?>
+<users>
+    <user>
+        <id>1</id>
+        <name>Mohith M</name>
+        <role>Student</role>
+        <department>CSE</department>
+        <email>mohith@gmail.com</email>
+    </user>
+
+    <user>
+        <id>2</id>
+        <name>satya T</name>
+        <role>Student</role>
+        <department>CSE-DS</department>
+        <email>satya@gmail.com</email>
+    </user>
+
+    <user>
+        <id>3</id>
+        <name>suresh kumar</name>
+        <role>Faculty</role>
+        <department>CSE-DS</department>
+        <email>suresh@gmail.com</email>
+    </user>
+
+    <user>
+        <id>4</id>
+        <name>sudeesh</name>
+        <role>Student</role>
+        <department>CSE</department>
+        <email>sudeesh@gmail.com</email>
+    </user>
+
+    <user>
+        <id>5</id>
+        <name>jaidhan</name>
+        <role>Faculty</role>
+        <department>CSE-DLC</department>
+        <email>jaidhan@gmail.com</email>
+    </user>
+
+    <user>
+        <id>6</id>
+        <name>bhumi</name>
+        <role>Student</role>
+        <department>CSE</department>
+        <email>bhumi@gmail.com</email>
+    </user>
+
+    <user>
+        <id>7</id>
+        <name>chandra shekar</name>
+        <role>Faculty</role>
+        <department>ECE</department>
+        <email>chandra@gmail.com</email>
+    </user>
+
+    <user>
+        <id>8</id>
+        <name>vinnu</name>
+        <role>Student</role>
+        <department>MPC</department>
+        <email>vinnu@gmail.com</email>
+    </user>
+
+    <user>
+        <id>9</id>
+        <name>himaja</name>
+        <role>Faculty</role>
+        <department>bio</department>
+        <email>himaja@gmail.com</email>
+    </user>
+
+    <user>
+        <id>10</id>
+        <name>kavya</name>
+        <role>Student</role>
+        <department>CSE</department>
+        <email>kavya@gmail.com</email>
+    </user>
+
+</users>
